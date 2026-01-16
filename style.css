@@ -1,0 +1,38 @@
+body {
+  background-color: rgb(123, 161, 230);
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: rgb(255, 0, 0);
+}
+
+.box {
+  border: 2px solid black;
+  padding: 10px 15px;
+  margin: 20px auto;
+  text-align: center;
+  width: fit-content;
+}
+
+
+li {
+    
+  
+  border: 2px solid black;
+  padding: 10px 15px;
+  margin: 20px auto;
+  text-align: center;
+  width: fit-content;
+ }
+
+h2 {
+    text-align: center;
+   }
+
+
+   ul a:hover
+   {
+    color:orchid;
+    background-color:brown;
+   }
